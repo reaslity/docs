@@ -148,3 +148,11 @@ Error codes and limits.
 Failed answers carry success:false and error-codes: missing-input-secret, invalid-input-secret, missing-input-response, invalid-input-response, timeout-or-duplicate, invalid-sitekey, domain-not-allowed, quota-exceeded, rate-limited.
 
 Monthly limits depend on the plan and are shown in your dashboard.
+
+## Open source
+
+What runs on your website can be audited.
+
+We believe in open source. That is why we publish on GitHub (github.com/reaslity) the Reaslity Verify widget, which is the code that runs in your visitors' browsers, the API documentation and the domain connection template, so that anyone can audit them.
+
+The platform's internal code is not published. If you find a flaw in what is published, write to hola@reaslity.com.
