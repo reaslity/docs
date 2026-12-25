@@ -151,8 +151,18 @@ Monthly limits depend on the plan and are shown in your dashboard.
 
 ## Open source
 
-What runs on your website can be audited.
+Why we publish the code that runs on your website.
 
-We believe in open source. That is why we publish on GitHub (github.com/reaslity) the Reaslity Verify widget, which is the code that runs in your visitors' browsers, the API documentation and the domain connection template, so that anyone can audit them.
+We believe in open source because trust is earned by letting people check, not by asking them to take our word. If code runs in your visitors' browsers, you should be able to see what it does and what data it reads.
 
-The platform's internal code is not published. If you find a flaw in what is published, write to hola@reaslity.com.
+More eyes also find flaws sooner, anyone can learn from it, and open standards let you leave whenever you want without rebuilding your website.
+
+That is why we publish on GitHub (github.com/reaslity) the Reaslity Verify widget, the API documentation and the domain connection template, so that anyone can audit them. The platform's internal code is not published. If you find a flaw in what is published, write to hola@reaslity.com.
+
+## Net neutrality
+
+Why we treat every website the same.
+
+We believe in net neutrality: the person using the internet decides what to see and use, and no intermediary should decide it for them. That is how a small business or a person with an idea competes on the same terms as a large company. In Colombia this principle is law (article 56 of Law 1450 of 2011).
+
+At Reaslity this means we do not slow down, prioritise or block websites because of their opinions, who publishes them or because they compete with us. The limits of each plan apply equally to everyone on it. We only act on what the hosting and acceptable use policy forbids, an order from a competent authority or an attack that affects the service.

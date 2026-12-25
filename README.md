@@ -151,8 +151,18 @@ Los límites mensuales dependen del plan y se ven en tu panel.
 
 ## Código abierto
 
-Lo que corre en tu sitio se puede auditar.
+Por qué publicamos el código que corre en tu sitio.
 
-Creemos en el código abierto. Por eso publicamos en GitHub (github.com/reaslity) el widget de Reaslity Verify, que es el código que se ejecuta en el navegador de tus visitantes, la documentación de la API y la plantilla de conexión de dominios, para que cualquiera los audite.
+Creemos en el código abierto porque la confianza se gana dejando revisar, no pidiendo que nos crean. Si un código corre en el navegador de tus visitantes, debes poder ver qué hace y qué datos lee.
 
-El código interno de la plataforma no está publicado. Si encuentras un fallo en lo publicado, escríbenos a hola@reaslity.com.
+Además, más ojos encuentran antes los fallos, cualquiera puede aprender de él y usar estándares abiertos te permite irte cuando quieras sin rehacer tu sitio.
+
+Por eso publicamos en GitHub (github.com/reaslity) el widget de Reaslity Verify, la documentación de la API y la plantilla de conexión de dominios, para que cualquiera los audite. El código interno de la plataforma no está publicado. Si encuentras un fallo en lo publicado, escríbenos a hola@reaslity.com.
+
+## Neutralidad de la red
+
+Por qué tratamos igual a todos los sitios.
+
+Creemos en la neutralidad de la red: quien entra a internet decide qué ver y qué usar, y ningún intermediario debería decidirlo por él. Así un negocio pequeño o una persona con una idea compite en las mismas condiciones que una empresa grande. En Colombia este principio está en la ley (artículo 56 de la Ley 1450 de 2011).
+
+En Reaslity esto significa que no frenamos, priorizamos ni bloqueamos sitios por lo que opinan, por quién los publica ni porque compitan con nosotros. Los límites de cada plan se aplican igual a todos los que lo tienen. Solo actuamos ante lo que prohíbe la política de hospedaje y uso aceptable, una orden de autoridad competente o un ataque que afecte al servicio.
